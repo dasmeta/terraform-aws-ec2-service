@@ -19,7 +19,7 @@ jobs:
       id-token: write
     steps:
     - name: Pre-Commit
-      uses: dasmeta/reusable-actions-workflows/pre-commit@4.4.0
+      uses: dasmeta/reusable-actions-workflows/pre-commit@4.5.0
       with:
         repo-token: ${{ secrets.GITHUB_TOKEN }}
         # A pull request is judged on the files it touched; a push to the
